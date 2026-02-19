@@ -1,0 +1,1 @@
+# JSW2026_Fodor_Daniel
